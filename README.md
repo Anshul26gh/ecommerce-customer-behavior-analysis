@@ -39,7 +39,7 @@ The dataset contains e-commerce event records with information about customer in
 
 The dataset contains three types of customer interactions: views, cart additions, and purchases.
 
-**Dataset source:** [Add the original dataset source link here.]
+**Dataset source:** https://www.kaggle.com/datasets/mkechinov/ecommerce-events-history-in-electronics-store?resource=download
 
 *Note: The raw dataset is not included in this repository. Please obtain it from the original source and place the required CSV file (`events.csv`) in the project directory.*
 
