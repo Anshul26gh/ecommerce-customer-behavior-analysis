@@ -1,0 +1,4 @@
+customer_segment,view,cart,purchase,sessions,unique_product_viewed,purchase_value
+Browsers,1.0,0.0,0.0,1.0,1.0,0.0
+Cart abandoners,2.0,1.0,0.0,1.0,1.0,0.0
+Purchasers,3.0,1.0,1.0,1.0,1.0,90.63
